@@ -1,0 +1,152 @@
+filters:
+  and:
+    - 'file.hasTag("book/brain-training")'
+    - 'file.ext == "md"'
+    - '!file.inFolder("09 Templates")'
+
+formulas:
+  days_left: 'if(due, (date(due) - today()).days, "")'
+  approx_words: '(file.size / 6).round(0)'
+  progress: 'if(target_words, ((file.size / 6) / target_words * 100).round(0).toString() + "%", "")'
+  claim_flag: 'if(!sources || sources.isEmpty(), "No source", if(!verified, "Not verified", if(tier == "contested", "Contested: show counter-evidence", "")))'
+  source_flag: 'if(!verified, "Not checked against original", if(!retraction_checked, "Retraction not checked", if(!peer_reviewed, "Not peer-reviewed: label it", "")))'
+
+properties:
+  note.number:
+    displayName: "#"
+  note.status:
+    displayName: Status
+  note.target_words:
+    displayName: Target words
+  note.tier:
+    displayName: Tier
+  note.sources:
+    displayName: Sources
+  note.verified:
+    displayName: Verified
+  note.chapter:
+    displayName: Chapter
+  note.study_type:
+    displayName: Study type
+  note.sample_size:
+    displayName: "n"
+  note.peer_reviewed:
+    displayName: Peer-reviewed
+  note.retraction_checked:
+    displayName: Retraction checked
+  formula.days_left:
+    displayName: Days left
+  formula.approx_words:
+    displayName: "~Words"
+  formula.progress:
+    displayName: Progress
+  formula.claim_flag:
+    displayName: Needs
+  formula.source_flag:
+    displayName: Needs
+
+views:
+  - type: table
+    name: Deadline
+    filters:
+      and:
+        - 'type == "project"'
+    order:
+      - file.name
+      - status
+      - due
+      - formula.days_left
+
+  - type: table
+    name: Chapters
+    filters:
+      and:
+        - 'type == "chapter"'
+    order:
+      - number
+      - file.name
+      - status
+      - formula.approx_words
+      - target_words
+      - formula.progress
+      - due
+    sort:
+      - property: number
+        direction: ASC
+    summaries:
+      formula.approx_words: Sum
+
+  - type: kanban
+    name: Chapter board
+    filters:
+      and:
+        - 'type == "chapter"'
+    groupBy:
+      property: note.status
+      direction: ASC
+    groupOrder:
+      - planned
+      - drafting
+      - revising
+      - done
+    order:
+      - file.name
+      - formula.approx_words
+
+  - type: table
+    name: Claims
+    filters:
+      and:
+        - 'type == "claim"'
+    groupBy:
+      property: chapter
+      direction: ASC
+    order:
+      - file.name
+      - tier
+      - sources
+      - verified
+      - formula.claim_flag
+
+  - type: table
+    name: Claims needing work
+    filters:
+      and:
+        - 'type == "claim"'
+        - 'formula.claim_flag != ""'
+    order:
+      - file.name
+      - chapter
+      - tier
+      - formula.claim_flag
+
+  - type: table
+    name: Sources
+    filters:
+      and:
+        - 'type == "source"'
+    order:
+      - file.name
+      - authors
+      - year
+      - study_type
+      - sample_size
+      - peer_reviewed
+      - retraction_checked
+      - verified
+      - tier
+    sort:
+      - property: year
+        direction: DESC
+
+  - type: table
+    name: Sources to check
+    filters:
+      and:
+        - 'type == "source"'
+        - 'formula.source_flag != ""'
+    order:
+      - file.name
+      - year
+      - study_type
+      - formula.source_flag

@@ -1,0 +1,21 @@
+{
+  "types": {
+    "type": "text",
+    "status": "text",
+    "priority": "text",
+    "created": "date",
+    "due": "date",
+    "tier": "text",
+    "study_type": "text",
+    "authors": "multitext",
+    "sources": "multitext",
+    "year": "number",
+    "sample_size": "number",
+    "number": "number",
+    "target_words": "number",
+    "peer_reviewed": "checkbox",
+    "retraction_checked": "checkbox",
+    "verified": "checkbox",
+    "tags": "tags"
+  }
+}
