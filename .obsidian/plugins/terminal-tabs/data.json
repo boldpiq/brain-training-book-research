@@ -1,0 +1,35 @@
+{
+  "profiles": [
+    {
+      "id": "xvo6kpmt",
+      "name": "zsh",
+      "command": "/bin/zsh",
+      "args": "-l"
+    },
+    {
+      "id": "iflizfu0",
+      "name": "bash",
+      "command": "/bin/bash",
+      "args": "-l"
+    }
+  ],
+  "defaultProfile": "xvo6kpmt",
+  "pythonPath": "",
+  "env": "",
+  "startDir": "vault",
+  "customStartDir": "",
+  "location": "bottom",
+  "closeOnExit": true,
+  "copyOnSelect": false,
+  "overrideHotkeys": true,
+  "macOptionIsMeta": false,
+  "linkVaultFiles": true,
+  "showViewHeader": false,
+  "fontFamily": "",
+  "fontSize": 13,
+  "lineHeight": 1.2,
+  "cursorStyle": "block",
+  "cursorBlink": true,
+  "scrollback": 10000,
+  "colorScheme": "auto"
+}

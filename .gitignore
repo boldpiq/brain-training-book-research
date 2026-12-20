@@ -1,0 +1,33 @@
+# --- Obsidian: per-device UI state and caches (Obsidian Sync handles these per device) ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+.trash/
+.DS_Store
+
+# --- Plugin data that holds tokens or machine-specific state ---
+.obsidian/plugins/blackglass/data.json
+.obsidian/plugins/omnisearch/
+.obsidian/plugins/*/cache/
+
+# --- Secrets: real values live outside the vault, never in it ---
+.env
+*.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.ovpn
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.*
+
+# --- Temporary and backup files ---
+*.tmp
+*.bak
+*.swp
+*~
