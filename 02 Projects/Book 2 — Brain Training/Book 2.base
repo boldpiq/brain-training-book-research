@@ -9,7 +9,7 @@ formulas:
   approx_words: '(file.size / 6).round(0)'
   progress: 'if(target_words, ((file.size / 6) / target_words * 100).round(0).toString() + "%", "")'
   claim_flag: 'if(!sources || sources.isEmpty(), "No source", if(!verified, "Not verified", if(tier == "contested", "Contested: show counter-evidence", "")))'
-  source_flag: 'if(!verified, "Not checked against original", if(!retraction_checked, "Retraction not checked", if(!peer_reviewed, "Not peer-reviewed: label it", "")))'
+  source_flag: 'if(!verified, "Not checked against original", if(!retraction_checked, "Retraction not checked", if(!peer_reviewed && study_type != "report" && study_type != "book", "Not peer-reviewed: label it", "")))'
 
 properties:
   note.number:

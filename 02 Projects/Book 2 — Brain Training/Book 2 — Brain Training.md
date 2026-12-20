@@ -28,6 +28,10 @@ Finished manuscript by **Friday 8 January 2027**, the end of the first week of J
 | 5–6 Jan | Evidence check | "Claims needing work" and "Sources to check" are both empty |
 | 7–8 Jan | Final edit | Full read-through; references formatted |
 
+## Research
+- **Start here:** [[Brain training — state of the evidence]] (synthesis of 25 sources, 2026-12-20)
+- Additional content arriving **Tuesday 22 December 2026**: drop it in `03 Research/Inbox`.
+
 ## Chapters
 ![[Book 2.base#Chapters]]
 
