@@ -39,11 +39,16 @@ Bediou et al. (2018). Meta-analysis of action video game impact on perceptual, a
 ## Limitations
 - Effects are probably overstated because of publication bias, which the authors acknowledge.
 
-## To check
-- **A correction has been published:** Crossref DOI `10.1037/bul0000168`. Read it and note what changed before citing any numbers.
+## Correction (confirmed 2026-12-22)
+Psychological Bulletin, 2018, Vol 144(9), 978-979. DOI `10.1037/bul0000168`, PMID 30148383. PubMed's abstract of the correction:
+> "In the article, a number of issues related to clustering in cases of partial overlap between participants were identified following publication. This document clarifies these issues and extends the original results by adding additional sensitivity analyses."
+The exact revised numbers are in the full-text erratum only (not in PubMed/Crossref metadata) — still need the full PDF to quote any corrected effect size before using one in the book.
+
+## Independent critique
+[[Hilgard 2019 — Overestimation of action-game training effects]] re-analysed the same studies and found the positive effect concentrated in the senior author's own lab, traced partly to undisclosed overlapping samples across publications ("salami slicing"). This is a stronger challenge than the correction above — read both before deciding how to present this result. Consider downgrading this source's own `tier` from `documented` toward `contested` once both are read in full.
 
 ## Why it matters for the book
-A rare area with some causal far-ish transfer. Ironically, it comes from commercial entertainment games, not 'brain training'.
+A rare area with some causal far-ish transfer. Ironically, it comes from commercial entertainment games, not 'brain training' — but the same-lab clustering and overlap issues mean this should be presented more cautiously than the headline numbers suggest.
 
 ## Supports claims
 <!-- Link claim notes here. -->

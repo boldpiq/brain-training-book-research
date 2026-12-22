@@ -29,8 +29,9 @@ Finished manuscript by **Friday 8 January 2027**, the end of the first week of J
 | 7–8 Jan | Final edit | Full read-through; references formatted |
 
 ## Research
-- **Start here:** [[Brain training — state of the evidence]] (synthesis of 25 sources, 2026-12-20)
-- Additional content arriving **Tuesday 22 December 2026**: drop it in `03 Research/Inbox`.
+- **Start here:** [[Brain training — state of the evidence]] (synthesis of 29 sources; compiled 2026-12-20, updated 2026-12-22)
+- 2026-12-22 pass added: post-2020 working-memory bias meta-analysis (Rodas 2024), an ADHD/children cognitive-training meta-analysis (Westwood 2023), a direct critique of the video-games evidence (Hilgard 2019), and verified conflict-of-interest text for Edwards 2017 and the Coe 2026 critique (Science Media Centre).
+- Still open: the book-angle decision (below), Coe 2026's own COI statement, and the Cognitive Training Data 2014 letter's authorship — see the brief's "Gaps to fill" section.
 
 ## Chapters
 ![[Book 2.base#Chapters]]

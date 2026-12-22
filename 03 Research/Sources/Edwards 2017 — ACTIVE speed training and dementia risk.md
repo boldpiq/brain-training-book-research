@@ -11,8 +11,8 @@ pmid: "29201994"
 sample_size: 2802
 population: "ACTIVE cohort, initially healthy older adults, 10-year follow-up"
 peer_reviewed: true
-funding: "National Institute of Nursing Research, National Institute on Aging"
-conflicts: ""
+funding: "National Institute of Nursing Research, National Institute on Aging, Indiana Alzheimer Disease Center, Cognitive and Aerobic Resilience for the Brain Trial (R01 AG045157)"
+conflicts: "Edwards consulted for Visual Awareness Inc. (1996–2005, owned the speed-training IP) and for Posit Science Inc. (~3 months, 2008, data analysis/publication); she currently serves on the DSMB for NIH grants held by Posit Science employees. Co-author Unverzagt's research received Posit Science site-licence support (2009–2012). Co-author Guey is employed by Moderna Therapeutics (unrelated). Clark, Xu and Ross declare no relevant conflicts."
 retraction_checked: true
 verified: false
 tier: contested
@@ -25,7 +25,7 @@ tags:
 
 > [!info] Provenance
 > Metadata confirmed via Crossref on 2026-12-20. Summary written from the **abstract only** (PubMed). No retraction found (Crossref update notices; PubMed publication type).
-> **Not yet verified against the full paper.** Tick `verified` once you have read it.
+> **Funding and conflicts confirmed 2026-12-22**, read directly from the PMC full-text article (not a summary). The rest of the paper (methods detail, discussion) is still not yet verified — tick `verified` once you have read it in full.
 
 ## Citation
 Edwards et al. (2017). Speed of processing training results in lower risk of dementia. *Alzheimer's & Dementia: Translational Research & Clinical Interventions*, 3(4), 603-611. https://doi.org/10.1016/j.trci.2017.09.002
@@ -41,8 +41,10 @@ Edwards et al. (2017). Speed of processing training results in lower risk of dem
 - The dose–response result isn't randomised. People who attend more sessions may differ in other ways.
 - Dementia was identified from interview- and performance-based methods, not clinical diagnosis. Check whether it was a pre-specified outcome.
 
-## To check
-- **Conflict of interest:** the speed-of-processing training was later sold commercially (BrainHQ, Posit Science). Read the paper's disclosures and record any author financial interests in `conflicts`.
+## Conflict of interest (verbatim, from the paper's declaration of interests)
+> "J.D.E. worked between 1996 to 2005 as a consultant conducting related research studies for Visual Awareness, Inc., who owned the intellectual property surrounding the speed of processing training software. Posit Science now markets the newest version of the training program. Over an approximate three-month period in 2008, J.D.E. worked as a limited consultant to Posit Science, Inc. to analyze data and prepare a publication. J.D.E. currently serves on the data safety and monitoring board of NIH grants awarded to employees of Posit Science. [...] F.W.U. received research support from Posit Science, Inc., in the form of site licenses for cognitive training programs for investigator-initiated research projects (2009–2012). D.O.C., H.X., and L.A.R. have no conflicts of interest relevant to these analyses."
+
+This is the lead author of the headline "brain training cuts dementia risk" finding disclosing a direct, multi-year consulting and oversight relationship with the company that now sells the trained product. Name this plainly in the book — it doesn't mean the result is wrong, but it is exactly the kind of funding/COI issue the evidence standard (rule 5) requires surfacing.
 
 ## Why it matters for the book
 The headline 'brain training cuts dementia risk' study. It's real, but borderline. Present it as contested.
