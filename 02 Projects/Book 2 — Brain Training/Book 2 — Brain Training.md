@@ -29,9 +29,12 @@ Finished manuscript by **Friday 8 January 2027**, the end of the first week of J
 | 7–8 Jan | Final edit | Full read-through; references formatted |
 
 ## Research
-- **Start here:** [[Brain training — state of the evidence]] (synthesis of 29 sources; compiled 2026-12-20, updated 2026-12-22)
-- 2026-12-22 pass added: post-2020 working-memory bias meta-analysis (Rodas 2024), an ADHD/children cognitive-training meta-analysis (Westwood 2023), a direct critique of the video-games evidence (Hilgard 2019), and verified conflict-of-interest text for Edwards 2017 and the Coe 2026 critique (Science Media Centre).
-- Still open: the book-angle decision (below), Coe 2026's own COI statement, and the Cognitive Training Data 2014 letter's authorship — see the brief's "Gaps to fill" section.
+- **Start here:** [[Brain training — state of the evidence]] (synthesis; compiled 2026-12-20, last updated 2026-12-22)
+- **69 sources now in `03 Research/Sources`** (up from 29), after two research passes:
+  - **First pass (2026-12-22):** post-2020 working-memory bias meta-analysis (Rodas 2024), an ADHD/children cognitive-training meta-analysis (Westwood 2023), a direct critique of the video-games evidence (Hilgard 2019), and verified conflict-of-interest text for Edwards 2017 and the Coe 2026 critique (Science Media Centre).
+  - **Second pass (2026-12-22):** scope confirmed as "improving the mind" broadly, not just commercial brain-training games (see Open decisions below). 11 parallel research agents covered MCI/dementia-specific cognitive training, global multidomain prevention trials (MAPT, PreDIVA, POINTER, J-MINT), named commercial products (Lumosity in-house, Nintendo Brain Age, Peak), non-Western RCTs (China, Korea, Japan), WHO guidelines + UFOV training, aerobic exercise, meditation/mindfulness, sleep, mnemonic techniques (method of loci/memory athletes), bilingualism, and nootropics/supplements. **All 11 have now reported and been written up as source notes.**
+- **Known gaps/caveats surfaced by this pass** (see the evidence brief for detail): China-based MCI meta-analysis (Wei 2024) has implausibly large effect sizes, likely domestic publication bias — flagged, not used uncritically. US POINTER (Baker 2025) was co-designed by its own funder (Alzheimer's Association) — an advocacy-org conflict distinct from industry funding. PreDIVA has no cognitive-training arm at all — kept only as a contrast point. Several sources (Roenker 2003, Clay 2005, Colcombe 2003, Miller 2011) have confirmed citations but only paraphrased, not verbatim, abstracts — flagged in each note, not yet citable with full confidence.
+- Still open: Coe 2026's own COI statement, and the Cognitive Training Data 2014 letter's authorship (Wayback Machine attempt failed — see that source note); the WHO 2026 guideline note needs direct primary-source confirmation (currently sourced from a secondary structured-guideline database).
 
 ## Chapters
 ![[Book 2.base#Chapters]]
@@ -71,7 +74,8 @@ Finished manuscript by **Friday 8 January 2027**, the end of the first week of J
 - **New chapter:** create a note in `Chapters/` from *Book — Chapter*, and set `number` and `target_words`.
 
 ## Open decisions
-- [ ] Working title
+- [x] **Book angle (2026-12-22):** confirmed — the book covers improving the mind broadly ("with more techniques"), not just commercial brain-training games. Scope now includes: aerobic exercise, meditation/mindfulness, sleep, mnemonic techniques, bilingualism, and nootropics/supplements, alongside computerised cognitive training.
+- [ ] Working title — should probably now reflect the broader scope, not just "brain training"
 - [ ] Pen name: the same as the first book, or a new one?
 - [ ] Licence and publication route
-- [ ] Target length (total words)
+- [ ] Target length (total words) — broader scope likely means a longer book or a tighter per-technique treatment; worth deciding once all research lands
