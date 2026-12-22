@@ -111,7 +111,7 @@ tags:
 **Still open:**
 - [ ] **Book angle:** is "brain training" the whole book, or one part of a wider look at improving the mind ("etc.")? That decides the next search. Nothing below can be researched responsibly until this is settled.
 - [ ] **Coe 2026's own conflict-of-interest statement** — only secondhand press reporting so far ("an author consults for and owns stock in Posit Science"). Needs reading directly from the paper.
-- [ ] **Cognitive Training Data 2014 letter's organiser/authorship and exact signatory count** — needs the archived (Wayback Machine) December 2014 original; the live page doesn't settle it either way.
+- [ ] **Cognitive Training Data 2014 letter's organiser/authorship and exact signatory count** — needs the archived (Wayback Machine) December 2014 original; the live page doesn't settle it either way. **Attempted and failed, 2026-12-22:** web.archive.org rate-limited every request from this environment; this needs a retry from elsewhere or a manual browser visit, not another search.
 - [ ] Other "mind" interventions, if in scope: aerobic exercise, sleep, meditation and mindfulness, bilingualism, learning a new skill, nootropics. **Gated on the book-angle decision above** — not researched.
 - [ ] Verify every source (old and new) against its full paper, then tick `verified`. Only the Science Media Centre note is currently `verified: true`; every study source, including today's four additions, is still abstract-only.
 - [ ] Bediou 2018's exact corrected effect sizes (full erratum PDF, paywalled in this pass).
